@@ -1,0 +1,68 @@
+{
+  "global_weights": {
+    "M1_search_volume": 0.35,
+    "M2_saturation": 0.25,
+    "M3_rating": 0.15,
+    "M4_price_index": 0.10,
+    "M5_brand_presence": 0.15
+  },
+  "categories": [
+    {
+      "id": "oral_care",
+      "name": "Oral Care",
+      "search_queries": [
+        "зубная паста",
+        "зубная щетка",
+        "электрическая зубная щетка",
+        "насадки для зубной щетки",
+        "ирригатор",
+        "зубная нить"
+      ],
+      "exclude_keywords": ["подарочный", "игрушка", "набор", "детский"],
+      "pg_brands": ["Oral-B", "Oral B", "OralB", "Blend-a-Med", "Blend a Med"],
+      "competitor_brands": ["Colgate", "Splat", "Rocs", "R.O.C.S", "Philips", "Waterpik"],
+      "weight_override": null
+    },
+    {
+      "id": "baby_care",
+      "name": "Baby Care",
+      "search_queries": [
+        "подгузники",
+        "памперсы",
+        "трусики подгузники",
+        "подгузники трусики",
+        "подгузники для новорожденных",
+        "ночные подгузники"
+      ],
+      "exclude_keywords": ["многоразовые", "ткань", "для кукол", "пелёнки"],
+      "pg_brands": ["Pampers", "Памперс"],
+      "competitor_brands": ["Huggies", "Libero", "Merries", "Моня", "Yokosun"],
+      "weight_override": {
+        "M1_search_volume": 0.50,
+        "M2_saturation":    0.20,
+        "M3_rating":        0.10,
+        "M4_price_index":   0.10,
+        "M5_brand_presence": 0.10
+      }
+    },
+    {
+      "id": "hair_care",
+      "name": "Hair Care",
+      "search_queries": [
+        "шампунь",
+        "бальзам для волос",
+        "маска для волос",
+        "кондиционер для волос",
+        "шампунь от перхоти"
+      ],
+      "exclude_keywords": ["для животных", "профессиональный салонный", "парикмахерский"],
+      "pg_brands": ["Head & Shoulders", "Head&Shoulders", "Pantene", "Herbal Essences", "Aussie"],
+      "competitor_brands": ["Clear", "Dove", "Schwarzkopf", "Loreal", "L'Oreal", "Garnier"],
+      "weight_override": null
+    }
+  ],
+  "thresholds": {
+    "min_search_volume": 1000,
+    "max_saturation_count": 5000
+  }
+}

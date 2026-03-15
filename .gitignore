@@ -1,0 +1,24 @@
+# Секреты и конфигурация
+.env
+*.env
+
+# Кеш и временные данные
+*_cache.json
+alice_responses.txt
+browser_data/
+
+# Логи
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Вложенный репозиторий (дубликат)
+Cup-IT-2026-CaseRiders/
+
+# Отчёты (опционально — раскомментируйте, если не хотите коммитить)
+# *.xlsx
+# *.json
